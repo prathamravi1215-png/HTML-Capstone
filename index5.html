@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamHome | Find Your Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="header">
+  <a href="#home" class="logo">DreamHome</a>
+  <nav aria-label="Main navigation">
+    <ul class="nav">
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#agents">Agents</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <h1>Find Your Home</h1>
+    <p>Discover the best properties for sale and rent</p>
+  </section>
+
+  <form class="search" role="search" onsubmit="return false">
+    <select id="city" aria-label="Location">
+      <option value="all">All Locations</option><option value="gurugram">Gurugram</option>
+      <option value="delhi">Delhi</option><option value="mumbai">Mumbai</option>
+    </select>
+    <select id="price" aria-label="Price">
+      <option value="all">Any Price</option><option value="low">Under ₹50 Lakh</option>
+      <option value="mid">₹50 Lakh - ₹1.5 Cr</option><option value="high">Above ₹1.5 Cr</option>
+    </select>
+    <select id="bed" aria-label="Bedrooms">
+      <option value="all">Bedrooms</option><option value="1">1 BHK</option><option value="2">2 BHK</option>
+      <option value="3">3 BHK</option><option value="4">4+ BHK</option>
+    </select>
+    <select id="type" aria-label="Property type">
+      <option value="all">All Types</option><option value="apartment">Apartment</option>
+      <option value="villa">Villa</option><option value="house">House</option>
+    </select>
+    <a href="#properties" class="btn">Search</a>
+  </form>
+
+  <section class="sec" id="properties">
+    <h2 class="t">Latest Properties</h2>
+    <div class="grid">
+      <article class="card prop" data-city="gurugram" data-price="high" data-bed="4" data-type="villa">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&q=60" alt="Luxury villa with garden">
+        <span class="tag">For Sale</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹2.8 Cr</p><h3>Luxury Villa</h3><p>Golf Course Road, Gurugram</p>
+          <ul class="spec"><li>4 Beds</li><li>3 Baths</li><li>3200 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300&q=50" alt="Villa exterior">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&q=50" alt="Villa living room"></div></details></div>
+      </article>
+      <article class="card prop" data-city="delhi" data-price="mid" data-bed="2" data-type="apartment">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=60" alt="Modern apartment building">
+        <span class="tag">For Sale</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹85 Lakh</p><h3>Modern Apartment</h3><p>Dwarka, Delhi</p>
+          <ul class="spec"><li>2 Beds</li><li>2 Baths</li><li>1100 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=300&q=50" alt="Apartment hall">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&q=50" alt="Apartment kitchen"></div></details></div>
+      </article>
+      <article class="card prop" data-city="mumbai" data-price="mid" data-bed="3" data-type="house">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&q=60" alt="Family house with lawn">
+        <span class="tag rent">For Rent</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹1.2 Cr</p><h3>Family House</h3><p>Andheri West, Mumbai</p>
+          <ul class="spec"><li>3 Beds</li><li>2 Baths</li><li>1800 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300&q=50" alt="House front view">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=300&q=50" alt="House interior"></div></details></div>
+      </article>
+      <article class="card prop" data-city="gurugram" data-price="low" data-bed="1" data-type="apartment">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=60" alt="Bright studio flat">
+        <span class="tag rent">For Rent</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹42 Lakh</p><h3>Studio Flat</h3><p>Sector 56, Gurugram</p>
+          <ul class="spec"><li>1 Bed</li><li>1 Bath</li><li>600 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&q=50" alt="Studio kitchen">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=300&q=50" alt="Studio building"></div></details></div>
+      </article>
+      <article class="card prop" data-city="mumbai" data-price="high" data-bed="3" data-type="apartment">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=60" alt="Sea view apartment interior">
+        <span class="tag">For Sale</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹3.5 Cr</p><h3>Sea View Apartment</h3><p>Bandra, Mumbai</p>
+          <ul class="spec"><li>3 Beds</li><li>3 Baths</li><li>2100 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300&q=50" alt="Apartment tower">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&q=50" alt="Apartment balcony"></div></details></div>
+      </article>
+      <article class="card prop" data-city="delhi" data-price="high" data-bed="4" data-type="villa">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=60" alt="Garden villa at dusk">
+        <span class="tag">For Sale</span><label class="heart" title="Save"><input type="checkbox" aria-label="Save property">♥</label>
+        <div class="b"><p class="price">₹1.9 Cr</p><h3>Garden Villa</h3><p>Vasant Kunj, Delhi</p>
+          <ul class="spec"><li>4 Beds</li><li>4 Baths</li><li>2800 sqft</li></ul>
+          <details><summary>View Gallery</summary><div class="gal">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=300&q=50" alt="Villa garden">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300&q=50" alt="Villa porch"></div></details></div>
+      </article>
+    </div>
+  </section>
+
+  <aside class="sec" id="agents">
+    <h2 class="t">Featured Agents</h2>
+    <div class="grid">
+      <article class="card agent"><div class="av" aria-hidden="true">AV</div><h3>Amit Verma</h3><small>Senior Agent</small><p>10+ years of experience in luxury properties.</p><a href="mailto:amit@dreamhome.com">✉ amit@dreamhome.com</a></article>
+      <article class="card agent"><div class="av" aria-hidden="true">PN</div><h3>Priya Nair</h3><small>Property Specialist</small><p>Expert in family homes and apartments.</p><a href="mailto:priya@dreamhome.com">✉ priya@dreamhome.com</a></article>
+      <article class="card agent"><div class="av" aria-hidden="true">RM</div><h3>Rahul Mehta</h3><small>Commercial Expert</small><p>Specialist in commercial and investment properties.</p><a href="mailto:rahul@dreamhome.com">✉ rahul@dreamhome.com</a></article>
+    </div>
+  </aside>
+
+  <section class="sec" id="why">
+    <h2 class="t">Why Choose Us</h2>
+    <div class="grid small">
+      <article class="card why"><span>🏆</span><h3>Trusted Experts</h3><p>Our agents are certified and highly experienced.</p></article>
+      <article class="card why"><span>💬</span><h3>24/7 Support</h3><p>We are always available to assist you.</p></article>
+      <article class="card why"><span>🔍</span><h3>Wide Selection</h3><p>Find properties that match your needs and budget.</p></article>
+      <article class="card why"><span>💰</span><h3>Best Deals</h3><p>Get the best prices and exclusive offers.</p></article>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Our numbers">
+    <div><b>1,200+</b>Properties Sold</div><div><b>350</b>Happy Clients</div>
+    <div><b>15</b>Years Experience</div><div><b>30</b>Expert Agents</div>
+  </section>
+
+  <section class="sec" id="blog">
+    <h2 class="t">Latest Blog Posts</h2>
+    <div class="grid">
+      <article class="card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500&q=50" alt="Home interior"><div class="b"><h3>5 Tips for First-Time Buyers</h3><p>Budget, location and loan basics before you book a site visit.</p></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&q=50" alt="Suburban house"><div class="b"><h3>Rent or Buy in 2026?</h3><p>A simple way to compare EMI against rent in your city.</p></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&q=50" alt="Modern home"><div class="b"><h3>Home Staging Ideas</h3><p>Small changes that help your property sell faster.</p></div></article>
+    </div>
+  </section>
+
+  <section class="sec faq">
+    <h2 class="t">Frequently Asked Questions</h2>
+    <details><summary>How do I schedule a site visit?</summary><p>Contact any agent above or send the enquiry form below.</p></details>
+    <details><summary>Are there any brokerage charges?</summary><p>Brokerage depends on the property. Our agents will share exact details before you proceed.</p></details>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2 class="t">Contact Us</h2>
+    <form class="form" action="#" method="post">
+      <label for="n">Name</label><input id="n" name="name" placeholder="Your full name" required>
+      <label for="e">Email</label><input id="e" type="email" name="email" placeholder="you@example.com" required>
+      <label for="i">Interested in</label>
+      <select id="i" name="interest"><option>Buying</option><option>Renting</option><option>Selling</option></select>
+      <label for="m">Message</label><textarea id="m" name="message" rows="4" placeholder="Tell us what you are looking for" required></textarea>
+      <button class="btn" type="submit">Send Enquiry</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 DreamHome. All rights reserved.</p>
+  <ul class="social">
+    <li><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg> LinkedIn</a></li>
+    <li><a href="https://github.com/prathamravi1215-png" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="22" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg> GitHub</a></li>
+  </ul>
+</footer>
+</body>
+</html>
